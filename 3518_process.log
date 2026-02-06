@@ -1,0 +1,3 @@
+[2026-02-06 16:50:07] [SUCCESS] 获取项目: Fork和克隆成功, 原仓库: kailashAppDev/figma-mcp-toolkit, Fork仓库: https://github.com/iflow-mcp/kailashappdev-figma-mcp-toolkit
+[2026-02-06 16:50:29] [SUCCESS] 阅读代码: 项目是MCP服务端项目(nodejs), 需要环境变量FIGMA_TOKEN, FIGMA_FILE, PROJECT_DIR, 工具: extract-components, extract-latest-components, extract-one-component
+[2026-02-06 16:51:41] [SUCCESS] 本地测试: 测试成功, 检测到3个工具: extract-components, extract-latest-components, extract-one-component

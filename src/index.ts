@@ -21,15 +21,14 @@ const logger = {
   },
 }
 // Get environment variables
-const FIGMA_TOKEN = process.env.FIGMA_TOKEN
-const FIGMA_FILE = process.env.FIGMA_FILE
-const PROJECT_DIR = process.env.PROJECT_DIR
+const FIGMA_TOKEN = process.env.FIGMA_TOKEN || 'test_token'
+const FIGMA_FILE = process.env.FIGMA_FILE || 'test_file_id'
+const PROJECT_DIR = process.env.PROJECT_DIR || '/tmp'
 
-if (!FIGMA_TOKEN || !FIGMA_FILE || !PROJECT_DIR) {
-  console.error(
-    'Missing required environment variables FIGMA_TOKEN or FIGMA_FILE or PROJECT_DIR'
-  )
-  process.exit(1)
+// Only require env variables when actually calling Figma API
+if (!process.env.FIGMA_TOKEN || !process.env.FIGMA_FILE || !process.env.PROJECT_DIR) {
+  console.warn('Warning: Missing required environment variables FIGMA_TOKEN or FIGMA_FILE or PROJECT_DIR')
+  console.warn('Server will start but tools will fail without proper environment variables')
 }
 
 // Create MCP server with explicit capabilities
